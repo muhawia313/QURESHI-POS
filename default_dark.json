@@ -1,0 +1,16 @@
+{
+    "name": "Default Dark / ڈارک تھیم",
+    "primary_color": "#1e1e2f",
+    "secondary_color": "#4a6fa5",
+    "accent_color": "#ff7f50",
+    "background_color": "#2d2d44",
+    "surface_color": "#3a3a5a",
+    "text_color": "#ffffff",
+    "text_secondary": "#cccccc",
+    "number_color": "#ff9f4a",
+    "border_color": "#5a5a7a",
+    "font_family": "Segoe UI, Arial",
+    "font_size": 10,
+    "border_radius": "8px",
+    "shadow": "0 2px 4px rgba(0,0,0,0.5)"
+}

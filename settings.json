@@ -1,0 +1,10 @@
+{}{
+    "currency": "Rs.",
+    "tax_rate": 0.0,
+    "tax_label": "VAT/GST",
+    "default_printer": "",
+    "language": "en",
+    "date_format": "dd/mm/yyyy",
+    "time_format": "hh:mm AM/PM",
+    "low_stock_alert": 10
+}

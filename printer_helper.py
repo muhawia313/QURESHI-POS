@@ -1,0 +1,1 @@
+# printer_helper.py - thermal and A4 printing helper

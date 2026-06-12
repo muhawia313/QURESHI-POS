@@ -1,0 +1,1 @@
+# test_stock_controller.py - stock controller test placeholder

@@ -1,0 +1,16 @@
+{
+    "name": "Default Light / لائٹ تھیم",
+    "primary_color": "#2c3e50",
+    "secondary_color": "#3498db",
+    "accent_color": "#e74c3c",
+    "background_color": "#f4f6f9",
+    "surface_color": "#ffffff",
+    "text_color": "#2c3e50",
+    "text_secondary": "#7f8c8d",
+    "number_color": "#e74c3c",
+    "border_color": "#bdc3c7",
+    "font_family": "Segoe UI, Arial",
+    "font_size": 10,
+    "border_radius": "6px",
+    "shadow": "0 2px 8px rgba(0,0,0,0.1)"
+}

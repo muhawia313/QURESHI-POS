@@ -1,0 +1,1 @@
+# event_bus.py - event system for inter-module communication

@@ -1,0 +1,1 @@
+# custom_table.py - enhanced QTableWidget

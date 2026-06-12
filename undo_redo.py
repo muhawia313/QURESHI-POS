@@ -1,0 +1,1 @@
+# undo_redo.py - undo/redo stack manager

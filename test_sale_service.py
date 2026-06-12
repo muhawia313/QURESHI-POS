@@ -1,0 +1,1 @@
+# test_sale_service.py - sale service test placeholder
